@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMINA KITCHEN | Evolution of Taste</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#ffb59e",
+                    "on-tertiary": "#2f3130",
+                    "error": "#ffb4ab",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#ff571a",
+                    "inverse-on-surface": "#303030",
+                    "outline": "#ad897e",
+                    "inverse-surface": "#e4e2e1",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface-dim": "#131313",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-tint": "#ffb59e",
+                    "secondary": "#c8c6c5",
+                    "on-secondary-container": "#bab8b7",
+                    "on-tertiary-container": "#282a2a",
+                    "tertiary": "#c6c7c6",
+                    "outline-variant": "#5c4037",
+                    "on-primary-container": "#521300",
+                    "on-primary-fixed": "#3a0b00",
+                    "surface": "#131313",
+                    "surface-container": "#1f2020",
+                    "error-container": "#93000a",
+                    "secondary-container": "#4a4949",
+                    "on-background": "#e4e2e1",
+                    "on-surface-variant": "#e6beb2",
+                    "inverse-primary": "#ae3200",
+                    "on-error": "#690005",
+                    "surface-variant": "#353535",
+                    "on-surface": "#e4e2e1",
+                    "primary-fixed-dim": "#ffb59e",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-bright": "#393939",
+                    "on-primary-fixed-variant": "#852400",
+                    "on-primary": "#5e1700",
+                    "surface-container-low": "#1b1c1c",
+                    "background": "#131313",
+                    "tertiary-fixed-dim": "#c6c7c6",
+                    "surface-container-highest": "#353535",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container-high": "#2a2a2a",
+                    "tertiary-container": "#909190",
+                    "on-secondary-fixed-variant": "#474646",
+                    "on-secondary": "#313030",
+                    "primary-fixed": "#ffdbd0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "8px",
+                    "stack-xl": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "display-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e4e2e1;
+        }
+        .glass-nav {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(0deg, rgba(19,19,19,1) 0%, rgba(19,19,19,0.4) 50%, rgba(19,19,19,0.7) 100%);
+        }
+    </style>
+</head>
+<body class="font-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-b border-outline-variant/30 glass-nav">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<span class="font-display-lg text-headline-md font-black text-primary">LUMINA KITCHEN</span>
+<div class="hidden md:flex gap-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1" href="index.html">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="menu.html">Menu</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="reservations.html">Reservations</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-md px-6 py-2 rounded-full font-bold uppercase tracking-widest scale-95 active:scale-90 transition-transform hover:bg-primary/90">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center scale-105 transform" data-alt="A high-end, professionally lit food photography shot of a signature molecular gastronomy dish. The plate features vibrant colors like electric orange and deep charcoal accents, set against a dark, moody restaurant background. Smoke or vapor from dry ice adds a dramatic, high-energy atmosphere. The visual style is premium and sophisticated with high contrast." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9D5y9CtVDEXttzTZM0d9V4KdflVW7jfnhthRPl-DaMspBymSfF9gd9E53uOuYdL7wkCxr58902Sxo-9-hSJc4gwwlrUAHj_Ac2BoW0_Ps-DQ97TXx7SoDKAc_mU5ltI_Ieh-q4PrlAK4e4EekulmuE98PZQ_ccAiJfnrBC-WTzkDSrSVUa2GTeBtqa0K9vbIvk5wowV-aTx46xkRuSlEH3IxGwzHar--asoH2E6ZwfMzMC4-p7zeBXTxm7ZvXMp1AZh3O2eZFE6EH')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-gutter max-w-4xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 leading-tight">
+                EVOLUTION <br/> OF <span class="text-primary italic">TASTE</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="bg-primary text-on-primary-container px-10 py-4 rounded-none font-headline-md uppercase tracking-tighter hover:bg-primary/80 transition-all border-2 border-primary">
+                    View Menu
+                </button>
+<button class="bg-transparent text-primary px-10 py-4 rounded-none font-headline-md uppercase tracking-tighter border-2 border-primary hover:bg-primary/10 transition-all">
+                    Our Story
+                </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-primary text-4xl">expand_more</span>
+</div>
+</section>
+<!-- Featured Section (Bento Grid Style) -->
+<section class="py-stack-xl px-gutter max-w-container-max mx-auto">
+<div class="mb-stack-lg text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">CURATED SELECTIONS</h2>
+<div class="h-1 w-24 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Starters -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-high aspect-[4/5] border border-outline-variant/20">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Close-up shot of architectural appetizers on a slate platter. Minimalist plating with micro-greens and vibrant orange emulsions. Dark charcoal backgrounds highlight the texture of the food. Professional food photography for a high-end urban kitchen." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD6lAmHMjxX9ba1sbcLw6JaU6RbnszHxc6CnjSywnUy2GUaf8znI4QBQ3CSXfNFsu2IWOeaOuotcVKtJCZ65OzF3i_F22D_4Up_0qk1JljLhsfmibiiKLqH9SOOk_TerHnZS_2SgLemfrP2jKoSJogkfKQNJbAPpPPaN2dPoiJOhFdTLySss-Rv4yBym8sNoFlVLD03RFFhBiq1GWT1xrE4i29QgF5MlEcwUYDtxdS035x17B8N4gXnX1tiiNAgMKYDsy0gMGghRXaa')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-8">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 font-label-md text-xs mb-4 inline-block">01</span>
+<h3 class="font-headline-md text-on-surface mb-2 uppercase">Starters</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-2">Small plates designed to awaken the palate with bold, unexpected textures.</p>
+</div>
+</div>
+<!-- Mains -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-high aspect-[4/5] border border-primary">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A masterfully prepared main course featuring seared protein with colorful vegetable purees. The lighting is dramatic, casting soft shadows on a deep black ceramic plate. High-contrast colors of orange and white pop against the dark environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDq89nj1PV1cfQTiw7Qx3ple3oBdW6Z68TrrVpKIc6p3Ket-sxfRqsoGdCexrKS7GSNa32YaAiZ5otqs81BZlt1YcjOkITNJVsf506tcgqqQS-dqTvY3eAdQG1XPcD1rPlfDbXoPkNUHXztHHKpveFKs2-dm8xRSGGNpYg5mtpwKCBC83_hxu9carlXbOuEqZbGr57fjnOiiDQsB7DUNi4L0BhuJnYZzuj1SOvaFJrPmsrX_SanJwSvdAITsY5Qa9Cn33nEArwbHe8e')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-8">
+<span class="bg-primary text-on-primary-fixed px-3 py-1 font-label-md text-xs mb-4 inline-block">FEATURED</span>
+<h3 class="font-headline-md text-primary mb-2 uppercase">Mains</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-2">Signature creations that redefine modern culinary boundaries.</p>
+</div>
+</div>
+<!-- Cocktails -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-high aspect-[4/5] border border-outline-variant/20">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Artisanal cocktail with custom ice and botanical garnishes. The glass is backlit, creating a glowing amber effect. Modern bar setting with dark wood and industrial accents. The vibe is electric and social-media ready." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXKRx2xms9QwSLc8sPdarnEJCHZZ38i2P8sXqHUsQoaFc-3sUC5HFQBD00yRSL8t0Jwl4txvmQsQRe7YaUL7GpoWIIFJ9cYV3j2DeP3ScOQK35e2LNpegLcmb-uCPhRoTQjKRk1sbC8VsOYT6klhfiVPstYt755-Zs_MZGUfbHowNTkEtL0WUXr-fhchaLPapn8OHm6FlPTbSWYgb159QWKKtBWWgDgH8kRTml7bQig4JlgOD2jzZd1RWrIr9maxhpprLk8XQj2zet')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-8">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 font-label-md text-xs mb-4 inline-block">03</span>
+<h3 class="font-headline-md text-on-surface mb-2 uppercase">Cocktails</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-2">Molecular mixology meets classic spirits for a high-energy social experience.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section: Overlapping Philosophy -->
+<section class="py-stack-xl bg-surface-container-lowest overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter relative">
+<div class="grid grid-cols-1 md:grid-cols-12 items-center gap-12">
+<div class="md:col-span-7 relative z-10">
+<div class="p-8 md:p-16 bg-surface-container border-l-4 border-primary shadow-2xl">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6 uppercase leading-none">The Lumina <br/>Philosophy</h2>
+<p class="font-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                            Lumina Kitchen is where traditional culinary craft meets electric urban energy. We believe dining should be a multisensory performance—a collision of high-energy visuals, unexpected flavor profiles, and professional precision. 
+                        </p>
+<p class="font-body-md text-on-surface-variant/80 mb-10 italic">
+                            "We don't just serve food; we curate moments that ignite the senses and spark conversation."
+                        </p>
+<a class="inline-flex items-center gap-4 text-primary font-bold uppercase tracking-widest hover:gap-6 transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="absolute -top-10 -left-10 w-32 h-32 border-2 border-primary/20 z-0 hidden md:block"></div>
+<div class="w-full aspect-[3/4] bg-cover bg-center relative z-20 shadow-2xl border-4 border-surface" data-alt="A stylish, blurry shot of a busy open kitchen. Chefs in black uniforms are moving with precision under warm, glowing pendant lights. The atmosphere is bustling and professional, capturing the 'heartbeat' of a modern high-end restaurant. Deep charcoal tones and electric orange highlights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRVJMdjjrEqpZhJsZJrQto8XNx9lr9x8TvJvKhSikRGaQOd0RINdoVEhKeGMpbJj9OJI3zrDTKUtUlWwSkU7tWQZJw3e3OrlIsz_MVMniqUxp3ad0YFJf-LkIkgU9kpqie0FXXXigffbNbsHkGpSf-fl3KpuLx5obHYepF8z2iW5nuFapEL6-hBtNhPKUm3i6V5CVmdtdKFSseFnFHR_VobLbY6YtuUWDXJRr2JVOBXgrIQ1iAZffNRpLBjpmzPZ-F7iJiytwyBM_9')"></div>
+<div class="absolute -bottom-6 -right-6 bg-primary w-full h-full -z-10 opacity-10"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Section: Instagram Gallery -->
+<section class="py-stack-xl px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase">Captured @Lumina</h2>
+<p class="text-on-surface-variant font-body-md">Join the conversation on social #LuminaKitchen</p>
+</div>
+<a class="bg-surface-container-high border border-outline px-6 py-2 uppercase font-label-md hover:bg-primary hover:text-on-primary transition-all" href="#">Follow Us</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square relative group cursor-pointer overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Instagram style photo of a group of trendy people laughing and sharing small plates at a dark, neon-lit restaurant table. High energy, authentic social moment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQr1kqP58HTvh3J24qhC1jZQHhghUIdySCe1jqleIMcj05IlCEP5h1uQPLhelYeC7-ml-ptQ_EKm0iHK0nZOwlx6PRwT9jgfYtWNOUk4BafJYzKaw7Q22BnINMXPBOWGqVN79tEcZWLOsKBTp3Bwr1_zZ3JV7L6qCK_5uLlYDGnEu03AZ4ozPsIjZX9XwGXLAoj72KhPuq6w3F9bKZLKQZJ-vG3NW5aptnqpOIl6P8_Mg1K2JguV8glT-aW6gTfaQ8Z4SYyXEWITqg')"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Close up of a vibrant cocktail with a flaming garnish. Modern urban aesthetic, dark background with orange sparks." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAokWsrHNR1V_ja4yudTPLHIOuWss-oFRKdUKzsUjjaF8cqOrZ2ePe-NqMTapk1F7BU0QmW_upTd4YunwaoAzJJ07srLpgo_2h7SvF9PujiY7MPlk27rbeOVxaZbadE1Qu8mvDkoRNVJZ8KAd4M93tnvlHnrrp9QmXepKI-ji74LDLw7czNN2NW8XzUTut7Pj6NBh5XLsFiwmIDViztSwJtipfiqH6cpYyHVIUI_oII3JoUrahFdcnbtbdleUvxfzPxcf5VZ_T-sGhv')"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A beautifully plated dessert with gold leaf and edible flowers. Minimalist, artistic, high-contrast photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDCskd5arCuiXugFXvUREVjAKSOY_1I5sSMFLpjgUlSnlhPikFE3AqXoZU87FHFKNojE7o8MGeMtaM0hdk7xtHYVprNHa5aEhklxYzP2K8ODZrOWrXtiuz42ieJFD1ul_ZOFzNAJynA-ZsiXJqWBYkrWj1U-1RVF48eEimjwYulgai_Iyk2a_T63di7vyopNHdeY7xamjQoN4ys7wfXEa6loyXL6QoJJkuLaNsIy3rt9bhfQdc-fUMcpKrPW6mNMTNlytygh5WJLQac')"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Wide shot of the restaurant interior featuring high ceilings, industrial decor, and a statement electric orange light installation. Modern and moody." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBz58nPRjLUq5GTnCDRngWgq6NUfWlfJVaoSCZA0MC5Gy8qdYytiAtMRPuNb2rn1wEGbk1qXsgfzs8fj8tmUE5-2WOhpkJ1PdrPsiJ04yN-04E_57j1fwiRvDf8OHtlxoQr21ZL7pruoeBi7dpHV2zx7FMjTrnZcu7fcRnW0ZeKJdx65g4WhY6KmDj87h0tie7j3XzGWucuIhG-onlbmWVe5BYi2Igtqnb_P_UGu1diHKckohStLgQJlX7-rrusN-kVT703CyCgZjIm')"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-stack-xl border-t border-outline-variant bg-surface-container-highest dark:bg-surface-container-highest">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-5">
+<span class="font-display-lg text-headline-md font-black text-primary mb-6 block">LUMINA KITCHEN</span>
+<p class="text-on-surface-variant font-body-md max-w-sm mb-8">
+                    Elevating the urban dining experience through bold design and revolutionary flavors.
+                </p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-md text-primary uppercase mb-6">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="menu.html">Menu</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="reservations.html">Reservations</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Private Dining</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-md text-primary uppercase mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">About Us</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Careers</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Press</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:underline decoration-primary underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="md:col-span-3">
+<h4 class="font-label-md text-primary uppercase mb-6">Join the Elite</h4>
+<p class="text-on-surface-variant font-body-md mb-6">Get exclusive early access to seasonal menus and events.</p>
+<div class="flex border-b border-on-surface-variant pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-on-surface font-label-md w-full p-0 uppercase" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="text-primary hover:translate-x-2 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-stack-xl pt-8 border-t border-outline-variant/30 px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-body-md text-label-md opacity-60">© 2024 LUMINA KITCHEN. ALL RIGHTS RESERVED.</span>
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-body-md text-xs hover:text-on-surface" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-body-md text-xs hover:text-on-surface" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and scroll effects
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2');
+            }
+        });
+
+        // Simple Fade In on Scroll Observer
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nestora | Conscious Living, Architectural Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb692",
+                        "secondary-fixed": "#ffdbcb",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#394b3d",
+                        "primary-fixed-dim": "#b7ccb9",
+                        "surface-bright": "#fff8f5",
+                        "tertiary-fixed": "#e5e2db",
+                        "on-secondary-fixed": "#341100",
+                        "outline": "#737872",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474742",
+                        "on-primary-fixed": "#0e1f13",
+                        "tertiary-container": "#5a5954",
+                        "primary-fixed": "#d3e8d5",
+                        "surface": "#fff8f5",
+                        "surface-container-low": "#fbf2ed",
+                        "surface-container-highest": "#e9e1dc",
+                        "secondary-container": "#feae87",
+                        "surface-variant": "#e9e1dc",
+                        "inverse-primary": "#b7ccb9",
+                        "on-tertiary-fixed": "#1c1c18",
+                        "outline-variant": "#c3c8c1",
+                        "on-secondary-container": "#793f21",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#d2cfc9",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#434843",
+                        "on-secondary-fixed-variant": "#6f3819",
+                        "surface-dim": "#e1d8d4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#c9c6c0",
+                        "secondary": "#8c4e2e",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fff8f5",
+                        "primary-container": "#4a5d4e",
+                        "inverse-surface": "#34302c",
+                        "primary": "#334537",
+                        "surface-tint": "#506354",
+                        "on-surface": "#1e1b18",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f8efea",
+                        "on-background": "#1e1b18",
+                        "on-primary-container": "#c0d5c2",
+                        "surface-container": "#f5ece7",
+                        "surface-container-high": "#efe6e2",
+                        "tertiary": "#42413d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["\"Source Serif 4\""],
+                        "headline-lg": ["\"Source Serif 4\""],
+                        "display-lg-mobile": ["\"Source Serif 4\""],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-md": ["\"Source Serif 4\""],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fff8f5;
+            color: #1e1b18;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 248, 245, 0.7);
+            backdrop-filter: blur(12px);
+        }
+        .nav-link-active {
+            border-bottom: 2px solid #8c4e2e;
+            padding-bottom: 4px;
+            font-weight: 700;
+            color: #8c4e2e;
+        }
+        .organic-shadow {
+            box-shadow: 0 20px 40px rgba(74, 93, 78, 0.08);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md docked full-width top-0 sticky border-b border-outline-variant/10 z-50">
+<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto w-full">
+<div class="font-display-lg text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight cursor-pointer">
+                Nestora
+            </div>
+<div class="hidden md:flex items-center gap-8 font-body-md text-body-md">
+<a class="text-secondary dark:text-secondary-fixed-dim font-bold border-b-2 border-secondary pb-1 cursor-pointer transition-opacity active:opacity-80" href="#">Explore Houses</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer active:opacity-80" href="#">3D Viewer</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer active:opacity-80" href="#">Mortgage Calc</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer active:opacity-80" href="#">Builder Directory</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary/90 transition-all cursor-pointer active:opacity-80">
+                    Get Started
+                </button>
+<button class="md:hidden flex items-center">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, wide-angle shot of a stunning, modern tiny house made of cross-laminated timber and large glass windows. The house is nestled in a misty, lush Pacific Northwest forest during golden hour. Soft amber light filters through the ancient evergreen trees, illuminating the organic textures of the wood and stone foundation. The atmosphere is serene, high-end, and deeply integrated with nature, mirroring the Nestora brand aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuACu3q1rrrpl8z9zIOkQc6uedGONp6KowbwIflvXk9yVwZUTbzHTqt7C574NHJIP7PNO3pnfhcV8evba-h9VGWZHDSgO1cN37WqRCELaivkyfFJnyRbbgUGyYyFXMsbYHKC37xzLsgWoTtE1N5DjJXERG-63XnlrWFdEO_OGFDkeIsNaTvodQOvbYz9co5m9w2T1Z7IpZT10jE5pwfOQD8uBVSu_C0OGkwP7uabzbWJQ05Y4eaD-a3l6nLb0nXqLOqca4KN4eRJ9rkb')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full text-white">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">
+                        Architecture in <br/>Harmony with Nature.
+                    </h1>
+<p class="font-body-lg text-body-lg mb-8 text-surface-bright/90">
+                        Nestora redefines sustainable living through precision-engineered tiny houses that don't compromise on luxury or space.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-secondary text-on-primary rounded-lg font-label-md text-label-md uppercase tracking-wider hover:bg-secondary/90 transition-all">
+                            View Collections
+                        </button>
+<button class="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/30 text-white rounded-lg font-label-md text-label-md uppercase tracking-wider hover:bg-white/20 transition-all">
+                            Our Philosophy
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Large, Go Small Philosophy -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest block mb-4">Our Essence</span>
+<h2 class="font-headline-lg text-headline-lg mb-6 text-primary">Live Large, Go Small</h2>
+<p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed mb-6">
+                        We believe that freedom isn't found in square footage, but in the quality of the spaces we inhabit. Nestora homes are designed using biomimicry principles and sustainable materials like charcoal-stained cedar and reclaimed stone.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" style="font-variation-settings: 'FILL' 1">energy_savings_leaf</span>
+<div>
+<h4 class="font-bold text-primary">Carbon Negative Build</h4>
+<p class="text-sm text-on-surface-variant">Every house uses cross-laminated timber that sequesters more carbon than it emits.</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" style="font-variation-settings: 'FILL' 1">grid_view</span>
+<div>
+<h4 class="font-bold text-primary">Intelligent Modularity</h4>
+<p class="text-sm text-on-surface-variant">Our patent-pending spatial systems expand for living and contract for efficiency.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="md:col-span-6 md:col-start-7 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden organic-shadow">
+<img class="w-full h-full object-cover" data-alt="A highly detailed interior view of a Nestora tiny house showcasing a minimalist kitchen with sage green cabinetry and sustainable stone countertops. A large window frames a view of a serene meadow. The lighting is bright and airy, emphasizing the clean lines and premium natural materials. The overall aesthetic is 'Modern Organic' with tactile textures like woven linen and light oak wood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMiBvm-eUYAro_otI8IC_p6QFcfy4SYjSnW3RP9BK4C7tq09rdfwRSm6HtKom_GMghlWYpcRFJ1TSpctvL-xRYCO9OXbgB8LDbVWmrvM-Gx_9Fv7Q7YiR_LyxcyJVbXgBzfhAQfc-d_ftiZ7OQKH5YMoYICHjcivbYQVTyGLdoPSuE1VLS-lEXqzS2PLcTtp80Burext7o0Yz6IzERgS-I87iRd8nKpyCjP3rBmHxF9UDvcoPR4k9MCGapNCaORi9A49RiuUoo3N3l"/>
+</div>
+<div class="absolute -bottom-12 -left-12 hidden lg:block w-64 p-6 glass-panel rounded-xl border border-outline-variant/10 organic-shadow">
+<p class="font-display-lg text-headline-md text-secondary">92%</p>
+<p class="text-sm text-on-surface-variant">Reduction in lifetime energy consumption compared to traditional homes.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Houses Bento Grid -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Featured Models</h2>
+<p class="text-on-surface-variant mt-2">Curated designs ready for your landscape.</p>
+</div>
+<a class="text-secondary font-bold flex items-center gap-2 group" href="#">
+                        View All Listings <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface rounded-xl overflow-hidden organic-shadow border border-outline-variant/10 flex flex-col group">
+<div class="relative overflow-hidden aspect-video">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="External view of the 'Lyra' model tiny house by Nestora. It features a dark-stained wood exterior and a rooftop terrace. Set against a backdrop of rolling hills and a clear blue sky. The architectural photography is high-contrast and crisp, emphasizing the precision of the build." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfd-zAH0nHEa3fyrRb50djEvh_FY-8xsq6iQoihJZUYtM6oq7WOdt4uCjupZfeLsf0XMPGa6omFNj1BQho8-7tBWDNEjLXYVH6dd1oRZ8bFWXOeW0eqijqNrQR3CTlVYrIhAJzR4jHLWA2sbGum6lbDXLjDXXBhlFgDyZ1LSdBnOcgSA2DAyAcxsnB3kVG4ngELSmYSaHt9o5cJ4aPCz7QE9FccngIFtd0DVgp3spUEYLm-Ef-K1-EoIUfR9B5ZJCgWeTbB2dny0Uy"/>
+<span class="absolute top-4 right-4 bg-tertiary text-on-tertiary px-3 py-1 text-xs font-bold rounded-full">New Arrival</span>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">The Lyra</h3>
+<p class="font-bold text-secondary text-xl">$145,000</p>
+</div>
+<p class="text-on-surface-variant text-sm mb-6">A 400 sq. ft. sanctuary featuring a master loft and dual-aspect living space.</p>
+<div class="mt-auto flex gap-3">
+<button class="flex-1 py-3 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors">
+                                    Book Tour
+                                </button>
+<button class="px-4 py-3 border border-outline text-primary rounded-lg hover:bg-surface-container-high transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">view_in_ar</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface rounded-xl overflow-hidden organic-shadow border border-outline-variant/10 flex flex-col group">
+<div class="relative overflow-hidden aspect-video">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="The 'Solis' model tiny house at sunset. Features large sliding glass doors and an integrated porch. The warm orange light of the sun reflects off the large windows. The setting is a dry, golden prairie. High-end architectural visualization." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFu9X5MGhvwe8XeQt3q9LmzJkticwDegoKFePa57T8SIrlvHGaP8qnK_7rki9xdE64xGvWwsZ1KtRVoxOJGjidypfW4cLAv2NgGZgwC_MyMa48HKiIYvj26Q5F12OBjcdGPaUAYsKa_alu7n0bIPHAdcZmH7eU3CWLJxzvTJIuS2c2c-cXD1DRHQ0aABvb_mogrDLLJrAlhsHtqu6fWIG_rZARb6iVvf2dad8rUh-459pwY7enQFQRQcZy_n1M23e-EUiritm_AZ2P"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">The Solis</h3>
+<p class="font-bold text-secondary text-xl">$118,000</p>
+</div>
+<p class="text-on-surface-variant text-sm mb-6">Engineered for off-grid desert living with integrated solar and water recycling.</p>
+<div class="mt-auto flex gap-3">
+<button class="flex-1 py-3 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors">
+                                    Book Tour
+                                </button>
+<button class="px-4 py-3 border border-outline text-primary rounded-lg hover:bg-surface-container-high transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">view_in_ar</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface rounded-xl overflow-hidden organic-shadow border border-outline-variant/10 flex flex-col group">
+<div class="relative overflow-hidden aspect-video">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="The 'Obscura' cabin by Nestora, a charred-wood (Shou Sugi Ban) retreat located in a snowy pine forest. Minimalist black exterior contrasts with the white snow. Warm light glows from within, suggesting a cozy, high-end interior sanctuary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDikzNH165iOx43XNns-rNbgAYKoo5GNm6z1reWN36K0mpsTJqhWUvkigNQx25Y9ydXXwFiicjt8C09rCowsWqG4mSFe-5D628kCVevwtDOw2rFfKApautRDpA8fT1ehb4gyqfGyv__ICPYEyLFmhr9-K7w6QAgnQ7z2_tWzAW4_wG7N5QizshHhDNyHaIKd5BiW007qeGm9AAnBoIWtqoYlXYGBlrvBasJ9_IsoMmtoP8SvOlYmeNmHVUgbJ6t6W-a-81GAi25iM-n"/>
+<span class="absolute top-4 right-4 bg-secondary text-on-primary px-3 py-1 text-xs font-bold rounded-full">Limited Edition</span>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">The Obscura</h3>
+<p class="font-bold text-secondary text-xl">$182,000</p>
+</div>
+<p class="text-on-surface-variant text-sm mb-6">Our most premium build using Shou Sugi Ban cedar and floor-to-ceiling glass.</p>
+<div class="mt-auto flex gap-3">
+<button class="flex-1 py-3 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors">
+                                    Book Tour
+                                </button>
+<button class="px-4 py-3 border border-outline text-primary rounded-lg hover:bg-surface-container-high transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">view_in_ar</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Access / Calculator Entry -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid md:grid-cols-2 gap-12">
+<div class="relative h-96 rounded-xl overflow-hidden group cursor-pointer border border-outline-variant/10 organic-shadow">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" data-alt="A detailed, clean architectural sketch of a tiny house blueprint on a light oak desk with professional drawing tools. The mood is creative, focused, and precise. Soft daylight enters from the side." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA8MXD7H-TwU1-P1VYiyWsowCC_rvWorzPq_GlwfNSHuQ3O6_vL16Y420MjJ9gABVenuAKX9NMMscM_CquF_BGwYJOMWuWgw7ekBkHx4gP3i34u_qdDOJpqyRTtmfT7lbpaQ4_1gvSFzi31HreGikH4Tkh62HHv73BJybT84rPPf6DS99u2ooJTHxKzxellHqXH8r6PNnB4ylkw5zOoRInv1qAWgmVRuZs7q8nDsXOwTb_ZBMK6-lKun36y4wUmGcvuWrTuAr-Ct92j')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 text-white">
+<h3 class="font-headline-lg text-headline-lg mb-2">Mortgage Calculator</h3>
+<p class="mb-6 text-white/80 max-w-sm">Estimate your monthly investment for a sustainable lifestyle with our specialized financial tools.</p>
+<button class="flex items-center gap-2 font-bold hover:gap-4 transition-all">
+                            Calculate Now <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative h-96 rounded-xl overflow-hidden group cursor-pointer border border-outline-variant/10 organic-shadow">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" data-alt="A montage of skilled artisans working with natural materials in a bright, modern workshop. One worker is carving wood, another is inspecting stone. The focus is on craft and quality. High-end, warm aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBLOHBGjlOp2IM3X1anVmG-gXYM61GpU6rdYDOvMHwZ3iLsRWTWrNL2oB7eDidzsjgtmdUGgznSydCx-TG3r4st9DPWYXRrXolncvEiEQ43eXpQpuM6ZbkX815OuuOv4MuEOsDTYT6pVUygyaunjTJpo6vDb5E8imuZlb0T13MWbzar0zjhoWJOgdZkcilICVSkcshqpROhylHe1MiEBprkqynZKBPpcvMKOxvm4gi3sdMg3y5d74Qy9cQZ-UnaAWSd3Zk0mSkoR9re')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 text-white">
+<h3 class="font-headline-lg text-headline-lg mb-2">Builder Directory</h3>
+<p class="mb-6 text-white/80 max-w-sm">Connect with our certified network of master craftspeople dedicated to organic architecture.</p>
+<button class="flex items-center gap-2 font-bold hover:gap-4 transition-all">
+                            Find a Builder <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-margin-desktop">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8">Ready to Build Your Sanctuary?</h2>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<div class="w-full md:w-auto p-8 border border-outline-variant bg-surface-container-highest rounded-xl text-left hover:border-secondary transition-colors cursor-pointer flex-1">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1">architecture</span>
+<h4 class="font-bold text-lg mb-2">Custom Build</h4>
+<p class="text-sm text-on-surface-variant">Design from scratch with our lead architects.</p>
+</div>
+<div class="w-full md:w-auto p-8 border border-outline-variant bg-surface-container-highest rounded-xl text-left hover:border-secondary transition-colors cursor-pointer flex-1">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1">view_in_ar</span>
+<h4 class="font-bold text-lg mb-2">3D Configurator</h4>
+<p class="text-sm text-on-surface-variant">Modify our existing models in real-time.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop py-section-gap max-w-container-max mx-auto w-full gap-12">
+<div class="max-w-xs">
+<div class="font-display-lg text-headline-md text-primary mb-6">Nestora</div>
+<p class="text-on-surface-variant mb-6 font-body-md text-body-md">Building for a sustainable future through architectural integrity and intentional living.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-primary uppercase text-xs tracking-widest">Navigation</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-primary uppercase text-xs tracking-widest">Legal</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-primary uppercase text-xs tracking-widest">Contact</h5>
+<p class="text-on-surface-variant text-sm">hello@nestora.eco</p>
+<p class="text-on-surface-variant text-sm">+1 (555) 0123 456</p>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-outline-variant/10 max-w-container-max mx-auto w-full text-center md:text-left">
+<p class="text-on-surface-variant text-sm">© 2024 Nestora. Building for a sustainable future.</p>
+</div>
+</footer>
+<!-- FAB for Contextual Action -->
+<div class="fixed bottom-8 right-8 z-50">
+<button class="group flex items-center gap-3 bg-secondary text-on-primary px-6 py-4 rounded-full shadow-2xl hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">maps_home_work</span>
+<span class="font-bold whitespace-nowrap">Customize Your Nest</span>
+</button>
+</div>
+<script>
+        // Simple scroll observer for entrance animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-8');
+                    entry.target.classList.remove('opacity-0');
+                }
+            });
+        }, observerOptions);
+
+        // Apply initial hidden states for animation
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'translate-y-8', 'opacity-0');
+            observer.observe(section);
+        });
+
+        // Ensure first section loads immediately
+        setTimeout(() => {
+            const hero = document.querySelector('section');
+            if(hero) {
+                hero.classList.remove('opacity-0', 'translate-y-8');
+                hero.classList.add('opacity-100');
+            }
+        }, 100);
+    </script>
+</body></html>

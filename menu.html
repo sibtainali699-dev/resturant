@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMINA KITCHEN | THE MENU</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+            font-size: 1.25rem;
+        }
+        /* Custom scrollbar for premium feel */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #131313; }
+        ::-webkit-scrollbar-thumb { background: #5c4037; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ffb59e; }
+        
+        .menu-grid-border {
+            border: 1px solid rgba(173, 137, 126, 0.2);
+        }
+        .accent-glow:hover {
+            box-shadow: 0 0 15px rgba(255, 181, 158, 0.1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#ffb59e",
+                        "on-tertiary": "#2f3130",
+                        "error": "#ffb4ab",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-container": "#ff571a",
+                        "inverse-on-surface": "#303030",
+                        "outline": "#ad897e",
+                        "inverse-surface": "#e4e2e1",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-dim": "#131313",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "secondary-fixed": "#e5e2e1",
+                        "surface-tint": "#ffb59e",
+                        "secondary": "#c8c6c5",
+                        "on-secondary-container": "#bab8b7",
+                        "on-tertiary-container": "#282a2a",
+                        "tertiary": "#c6c7c6",
+                        "outline-variant": "#5c4037",
+                        "on-primary-container": "#521300",
+                        "on-primary-fixed": "#3a0b00",
+                        "surface": "#131313",
+                        "surface-container": "#1f2020",
+                        "error-container": "#93000a",
+                        "secondary-container": "#4a4949",
+                        "on-background": "#e4e2e1",
+                        "on-surface-variant": "#e6beb2",
+                        "inverse-primary": "#ae3200",
+                        "on-error": "#690005",
+                        "surface-variant": "#353535",
+                        "on-surface": "#e4e2e1",
+                        "primary-fixed-dim": "#ffb59e",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-bright": "#393939",
+                        "on-primary-fixed-variant": "#852400",
+                        "on-primary": "#5e1700",
+                        "surface-container-low": "#1b1c1c",
+                        "background": "#131313",
+                        "tertiary-fixed-dim": "#c6c7c6",
+                        "surface-container-highest": "#353535",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary-container": "#909190",
+                        "on-secondary-fixed-variant": "#474646",
+                        "on-secondary": "#313030",
+                        "primary-fixed": "#ffdbd0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "8px",
+                        "stack-xl": "64px",
+                        "margin-mobile": "20px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar (Shared Component) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md font-black text-primary">LUMINA KITCHEN</div>
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1" href="#">Menu</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="#">Reservations</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-bold uppercase tracking-widest text-sm hover:scale-95 active:scale-90 transition-all duration-300">
+                Book Now
+            </button>
+</div>
+</header>
+<main class="pt-32 pb-stack-xl">
+<!-- Hero Section / Title -->
+<section class="max-w-container-max mx-auto px-gutter mb-stack-xl">
+<div class="flex flex-col md:flex-row items-end justify-between border-b-2 border-primary pb-4">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg uppercase leading-none">THE MENU</h1>
+<p class="font-label-md text-label-md text-primary tracking-[0.2em] mb-2 uppercase">Lumina Kitchen &amp; Lounge</p>
+</div>
+</section>
+<!-- Category Grid Wrapper -->
+<div class="max-w-container-max mx-auto px-gutter space-y-stack-xl">
+<!-- Category: Appetizers -->
+<section id="appetizers">
+<div class="flex items-center gap-4 mb-stack-lg">
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase italic tracking-tighter">Appetizers</h2>
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Item 1 -->
+<div class="menu-grid-border p-stack-md bg-surface-container-low accent-glow transition-all duration-300 group">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">TRUFFLE ARANCINI</h3>
+<span class="bg-primary text-on-primary-container px-2 py-0.5 text-xs font-bold">$18</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-4 opacity-80">Wild mushroom risotto, black truffle essence, aged parmesan, roasted garlic aioli.</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-primary" title="Vegetarian">dual_screen</span>
+<span class="material-symbols-outlined text-secondary" title="Contains Nuts">nutrition</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="menu-grid-border p-stack-md bg-surface-container-low accent-glow transition-all duration-300 group">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">CHARRED OCTOPUS</h3>
+<span class="bg-primary text-on-primary-container px-2 py-0.5 text-xs font-bold">$24</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-4 opacity-80">Spanish octopus, smoked paprika, fingerling potatoes, salsa verde, lemon zest.</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-primary" data-weight="fill" title="Gluten Free">workspace_premium</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="menu-grid-border p-stack-md bg-surface-container-low accent-glow transition-all duration-300 group">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">BURRATA HEAVEN</h3>
+<span class="bg-primary text-on-primary-container px-2 py-0.5 text-xs font-bold">$21</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-4 opacity-80">Heirloom tomatoes, balsamic pearls, basil crystals, toasted ciabatta crumbs.</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-primary" title="Vegetarian">dual_screen</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Signature Mains -->
+<section id="mains">
+<div class="flex items-center gap-4 mb-stack-lg">
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase italic tracking-tighter">Signature Mains</h2>
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Featured Main - Large Card -->
+<div class="md:col-span-8 menu-grid-border overflow-hidden bg-surface-container-high group relative">
+<div class="h-64 md:h-80 overflow-hidden relative">
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-500 z-10"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A gourmet close-up shot of a perfectly seared premium Wagyu beef steak, topped with a delicate gold leaf garnish and served with vibrant microgreens. The lighting is dramatic, high-contrast, and focused, emphasizing the rich textures and juices. The background is a moody, dark charcoal restaurant interior with subtle orange light leaks echoing the electric orange accent of the brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDj0I4Bze9BZ9P4kI2bNKRzSIm6-6cbq_fWyUajvDwjiBTL_wXD90lJKVnFWQlcw2GcZQRU2g7uI0CIZWrTJiDKgy4Qx5pPihDU8pesR3e1SlXJpNQyMSr9E2h5bkPHOXY0gs-ZPcBXHx70nB7awjxDClH8KEiip04jPA_1jiOL7QK8H9BA6SFXAZqs26GOJnGzOENajgdE6Jlnbe4VhxH2iqi_EsYrVX7O-Ypo9XKmTwaE6Pmv0W_xLosldD0MktmpGJb0cgNLcDye')"></div>
+<div class="absolute top-4 right-4 z-20">
+<span class="bg-primary-container text-on-primary-container px-4 py-1 text-lg font-black tracking-tighter shadow-xl">$85</span>
+</div>
+</div>
+<div class="p-stack-lg">
+<div class="flex items-center gap-2 mb-2">
+<h3 class="font-display-lg text-headline-lg uppercase group-hover:text-primary transition-colors">A5 WAGYU STRIP</h3>
+<span class="material-symbols-outlined text-primary" data-weight="fill" title="House Specialty">star</span>
+</div>
+<p class="text-on-surface-variant font-body-lg mb-6 max-w-2xl">Miyazaki prefecture A5 Wagyu, smoked bone marrow butter, black garlic reduction, and salt-crusted asparagus. A symphony of marbling and fire.</p>
+<div class="flex items-center gap-6">
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary">restaurant</span>
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant self-center">Chef's Choice</span>
+</div>
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+</div>
+</div>
+</div>
+<!-- Smaller Main -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<div class="menu-grid-border p-stack-md bg-surface-container-low h-full flex flex-col justify-between group">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">LUMINA RISOTTO</h3>
+<span class="bg-primary text-on-primary-container px-2 py-0.5 text-xs font-bold">$34</span>
+</div>
+<p class="text-on-surface-variant font-body-md opacity-80 mb-4">Saffron infused Carnaroli rice, butter-poached lobster tail, champagne foam.</p>
+</div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-primary" data-weight="fill">workspace_premium</span>
+</div>
+</div>
+<div class="menu-grid-border p-stack-md bg-surface-container-low h-full flex flex-col justify-between group">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">EGGPLANT STEAK</h3>
+<span class="bg-primary text-on-primary-container px-2 py-0.5 text-xs font-bold">$28</span>
+</div>
+<p class="text-on-surface-variant font-body-md opacity-80 mb-4">Miso glazed eggplant, cauliflower puree, crispy shallots, chili oil infusion.</p>
+</div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-primary">dual_screen</span>
+<span class="material-symbols-outlined text-primary">eco</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Decadent Desserts -->
+<section id="desserts">
+<div class="flex items-center gap-4 mb-stack-lg">
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase italic tracking-tighter">Decadent Desserts</h2>
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex gap-4 p-4 bg-surface-container-low border-l-4 border-primary">
+<div class="w-24 h-24 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A close-up of a melting chocolate fondant with a liquid gold center pouring out. The plate is dusted with fine cocoa powder and decorated with a single edible violet. High-contrast lighting captures the steam and the glossy texture of the warm chocolate, set against a dark, professional kitchen background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4a4cCeQpbQwAgJt2rOe2EwgtXzsvVAeJROdmvWTFzlzPs9ttnkokAZq1DufcSH7mi64DUVK8Oi8ikNr8BBZgyO5ErouxwflBklZmnJsQ_sQIsvaaDCyN7fxzG-zruSckRIO_pKxGzFNwhPNVW6fnGHkV3VTAttQaFbFPdDA6ncQYni_a1WeA9H7oTMzO_dnWkHgqHMSOo0etSSBaTfJU_Yp7As62mGYTqxvBEvBRzbEI-7M1iJ-CNotcXQgTw7XH3RExsYfCxqzBS"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between">
+<h3 class="font-headline-md text-on-surface">GOLDEN FONDANT</h3>
+<span class="text-primary font-black">$16</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">70% dark chocolate lava cake, honeycomb crunch, Tahitian vanilla bean gelato.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 bg-surface-container-low border-l-4 border-outline-variant">
+<div class="w-24 h-24 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A deconstructed lemon tart with peaks of toasted meringue, zest of lime, and a translucent citrus glaze. The dessert is presented on a textured slate plate in a minimalist, modern style. Bright, crisp studio lighting highlights the crystalline textures of the sugar and the softness of the meringue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1qM1lAFYpNbwT1sl4EtRTGggJVyyXGPFUyCpVWouONB8t4bhtcYRK1WXjN1AGEPQ2bon0UrVQmTSmWQPow8kMohoauoEP8he8BvJABDj2h_BT_--4U1Zb1lnPOYWSs8doBV94PmPmB60bZ8UlKLtNBaHNGOFGQyTADClSi1RBYUkC5Vn76v8eNuuRdMflqaijHV6IY-xc6y-xPPiuXIHtt_Vntko_WdsfkyDuMdcYstNr0NuTdLqbBJpoBXV2scrJxq-ir7Yq8spL"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between">
+<h3 class="font-headline-md text-on-surface">CITRUS DECONSTRUCT</h3>
+<span class="text-primary font-black">$14</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Lemon curd, toasted meringue clouds, shortbread crumble, yuzu sorbet.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Craft Cocktails -->
+<section id="cocktails">
+<div class="flex items-center gap-4 mb-stack-lg">
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase italic tracking-tighter">Craft Cocktails</h2>
+<span class="h-px flex-grow bg-outline-variant/30"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="menu-grid-border p-6 bg-surface-container-highest text-center group flex flex-col justify-between">
+<div class="mb-4 overflow-hidden h-40">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A vibrant, neon-orange cocktail in a chilled crystal glass, garnished with a sprig of fresh rosemary and a dehydrated orange slice. The drink is glowing under atmospheric bar lighting, creating deep shadows and bright reflections. The overall aesthetic is high-energy, sophisticated, and ready for social media." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBJqTwoGgAOH8foeOQKei_2OB1s91yzLVWm6o0Rm7lpExNy3lhIVwMz4KLDZ5tdbznzPUjLi95WZLnu-i2JoGU3fOBA9Ojn2bQLEuAciMIDkQJX4jycB-8qOe60o-Lf4fDInlmeQrxSgzhpGpBlmCZ0ocTgmXIrDM8bDxu06vDpDp1arGDjjIi-TcL8F-Ov1Jz51CpOwtfrO7vrG6SaxfgE1WhY3gw9ilaBI1CROPrca8Ns8ptIlS6dJI2_wMHBzRmRcx71rrNWpmG"/>
+</div>
+<h3 class="font-headline-md mb-2">ELECTRIC NEGRONI</h3>
+<p class="text-on-surface-variant text-sm mb-4">Gin, hibiscus infused vermouth, campari, orange bitters.</p>
+<span class="text-primary font-black text-xl">$19</span>
+</div>
+<div class="menu-grid-border p-6 bg-surface-container-highest text-center group flex flex-col justify-between">
+<div class="mb-4 overflow-hidden h-40">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A sophisticated martini glass holding a clear liquid with a single large, clear ice cube and a silver olive skewer. The background is a blurred high-end bar with warm ambient lighting. The style is ultra-clean, minimalist, and luxury-focused, with sharp focus on the glass rim and the ice." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzJLmVn-34ie5FW8jUoDOdg4oEf2pMwdw4du3npGeLeKy-EZhJkoI753pp62ESloGKttY_bXkaN8Ew1LSIiTkw3f9rD0d4zo52Nqra8LRkOoo0g8MMj00NND7lm27mdKXxFNY9WY2EWtEN63I_YR2uavgCPs3wVBYjiFBaqDVIFztWLEf-k6uVL0mggC95oAaEKwpEJlVDTIcVNhDs3XIUpDxCinxuKt91eaaBb0mmwSaltKabKKL_pM9RnT7MYqU_EuFEh5XkPYf3"/>
+</div>
+<h3 class="font-headline-md mb-2">MIDNIGHT MARTINI</h3>
+<p class="text-on-surface-variant text-sm mb-4">Vodka, activated charcoal, dry vermouth, lemon twist.</p>
+<span class="text-primary font-black text-xl">$20</span>
+</div>
+<div class="menu-grid-border p-6 bg-surface-container-highest text-center group flex flex-col justify-between">
+<div class="mb-4 overflow-hidden h-40">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A refreshing, tall green cocktail filled with crushed ice, fresh mint leaves, and slices of lime. The condensation on the glass is visible, suggesting an icy cold temperature. The background is a high-contrast dark interior, making the vibrant greens of the cocktail pop with life and energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSBV2BztdCj7Udxz2kQE5KFjcMlLjwuZuQEGQwY7N_x_kqPXk-uXECQCnLVYriWJJffgPfgA_uFtnpyA5ami1uWU8qXasaK7zL2rrzADszOK2KeaiYDMrHPJsqWY3Psboyu6Kyw_ja6rjcVDRo9-G7XrJfc3h9_bhVZq7dKfei965AoVPmpdnsOQjhTdOPvEdDcwEiz4UdmzicB0XD0zgHVWvQqJ_Xleqkd9mI8ErFMu4ANXSR7grCFzW-5z7ayxVaF7t6mde0nk8J"/>
+</div>
+<h3 class="font-headline-md mb-2">BASIL SMASH</h3>
+<p class="text-on-surface-variant text-sm mb-4">Bourbon, fresh basil, lemon, simple syrup, soda.</p>
+<span class="text-primary font-black text-xl">$18</span>
+</div>
+<div class="menu-grid-border p-6 bg-surface-container-highest text-center group flex flex-col justify-between">
+<div class="mb-4 overflow-hidden h-40">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A short whiskey glass with an amber-colored liquid and a large square ice block. A thin trail of smoke is rising from a charred piece of cinnamon on top. The mood is warm, smoky, and mysterious. Lighting is low-key, highlighting the golden hues of the bourbon and the intricate details of the wood-grain table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtl1rGNG1GymnT--T11X_tLtM9eiDPmr3bsTlf8iaLC39naZgB4TWfCbHNIafkMYM0Jm7jvSdS70K6f5NkbQfqXZdOc6eAxyGwwB9UO68kUGLO-Bi009i3pHJ8WBWwq1bBFPwohDx8dzb5wNgH_DPbstOULNEDNLwJ08PdIfUsXV6XZLXUDGJJxnqthJFKXqSJiTdToFMGXEi2PUYBGk_gQG8ibElXcGypvJwCCIuxYEUinPobrz9Umlp0vAW3aHHoKIHLaB4bCoTj"/>
+</div>
+<h3 class="font-headline-md mb-2">SMOKE &amp; OAK</h3>
+<p class="text-on-surface-variant text-sm mb-4">Smoked bourbon, maple, bitters, cedar wood smoke.</p>
+<span class="text-primary font-black text-xl">$22</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-highest border-t border-outline-variant w-full py-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-4">
+<div class="font-display-lg text-headline-md font-black text-primary mb-4">LUMINA KITCHEN</div>
+<p class="font-body-md text-on-surface-variant">Elevating the urban dining experience through fire, flavor, and electric atmosphere.</p>
+</div>
+<div class="md:col-span-4 flex flex-col gap-2">
+<h4 class="font-label-md text-on-surface font-bold uppercase mb-2">Navigation</h4>
+<a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Terms of Service</a>
+<a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Careers</a>
+<a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Press</a>
+</div>
+<div class="md:col-span-4">
+<h4 class="font-label-md text-on-surface font-bold uppercase mb-2">Connect</h4>
+<div class="flex gap-4">
+<button class="w-10 h-10 border border-outline flex items-center justify-center hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">share</span>
+</button>
+<button class="w-10 h-10 border border-outline flex items-center justify-center hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">public</span>
+</button>
+<button class="w-10 h-10 border border-outline flex items-center justify-center hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">mail</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-12 mt-stack-lg border-t border-outline-variant/30 pt-stack-md">
+<p class="font-body-md text-on-surface-variant text-sm uppercase tracking-widest opacity-80">© 2024 LUMINA KITCHEN. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple interaction for category filtering or highlighting
+        document.querySelectorAll('.menu-grid-border').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>

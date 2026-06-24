@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumina Kitchen | Secure Your Table</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#ffb59e",
+                    "on-tertiary": "#2f3130",
+                    "error": "#ffb4ab",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#ff571a",
+                    "inverse-on-surface": "#303030",
+                    "outline": "#ad897e",
+                    "inverse-surface": "#e4e2e1",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface-dim": "#131313",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-tint": "#ffb59e",
+                    "secondary": "#c8c6c5",
+                    "on-secondary-container": "#bab8b7",
+                    "on-tertiary-container": "#282a2a",
+                    "tertiary": "#c6c7c6",
+                    "outline-variant": "#5c4037",
+                    "on-primary-container": "#521300",
+                    "on-primary-fixed": "#3a0b00",
+                    "surface": "#131313",
+                    "surface-container": "#1f2020",
+                    "error-container": "#93000a",
+                    "secondary-container": "#4a4949",
+                    "on-background": "#e4e2e1",
+                    "on-surface-variant": "#e6beb2",
+                    "inverse-primary": "#ae3200",
+                    "on-error": "#690005",
+                    "surface-variant": "#353535",
+                    "on-surface": "#e4e2e1",
+                    "primary-fixed-dim": "#ffb59e",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-bright": "#393939",
+                    "on-primary-fixed-variant": "#852400",
+                    "on-primary": "#5e1700",
+                    "surface-container-low": "#1b1c1c",
+                    "background": "#131313",
+                    "tertiary-fixed-dim": "#c6c7c6",
+                    "surface-container-highest": "#353535",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container-high": "#2a2a2a",
+                    "tertiary-container": "#909190",
+                    "on-secondary-fixed-variant": "#474646",
+                    "on-secondary": "#313030",
+                    "primary-fixed": "#ffdbd0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "8px",
+                    "stack-xl": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "display-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        input:-webkit-autofill,
+        input:-webkit-autofill:hover, 
+        input:-webkit-autofill:focus {
+            -webkit-text-fill-color: #e4e2e1;
+            -webkit-box-shadow: 0 0 0px 1000px #131313 inset;
+            transition: background-color 5000s ease-in-out 0s;
+        }
+        .bg- culinary-overlay {
+            background: linear-gradient(rgba(19, 19, 19, 0.85), rgba(19, 19, 19, 0.95));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-surface/80 border-b border-outline-variant/30 px-gutter py-4">
+<div class="max-w-container-max mx-auto flex justify-between items-center">
+<a class="font-display-lg text-headline-md font-black text-primary dark:text-primary tracking-tight" href="#">LUMINA KITCHEN</a>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary transition-colors" href="#">Menu</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1" href="#">Reservations</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-bold uppercase tracking-widest text-xs hover:bg-primary transition-all active:scale-95">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="relative min-h-screen pt-24 pb-stack-xl flex items-center justify-center">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center scale-105 blur-sm" data-alt="A moody, high-contrast cinematic shot of a professional restaurant kitchen in a deep charcoal setting. Electric orange flames flicker from a copper pan as a chef tosses ingredients. Soft amber lights glow in the background, creating a sophisticated and energetic urban dining atmosphere. The lighting is low-key with sharp highlights on stainless steel surfaces." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDY_YnttukZGZI0tCEGNL2mMk2nNc4K3oPZ-cMVLJeSyVVlWFrx3gocY1wLdeTUK3Cw1R2wC_BMSn-qGlZPj4oBbZ-q-I91CMODbBOlh3C_uuEPt1NwO9ITjV_gaNYjLQBWKbF6lQsot10pjChgKUkrZUvHCIygqmbJmTd1SEjOcK0bZVHhgymmABvm0_GEDIqNZnMLC0x1t99RuoaTbz5MEQ_xLC7OLBw6SrTwkazSg07r03-wtTzJCNUwaU4eG_JyPtc-B_qz4wak')">
+</div>
+<div class="absolute inset-0 bg- culinary-overlay"></div>
+</div>
+<section class="relative z-10 w-full max-w-container-max px-gutter">
+<div class="flex flex-col items-center">
+<!-- Title Section -->
+<div class="text-center mb-stack-lg">
+<span class="text-primary font-label-md uppercase tracking-[0.3em] mb-4 block animate-pulse">Experience Perfection</span>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg text-on-surface uppercase mb-4 leading-none">
+                        SECURE YOUR <span class="text-primary-container">TABLE</span>
+</h1>
+<p class="max-w-2xl mx-auto text-on-surface-variant font-body-lg">
+                        Join us for an evening of culinary artistry. Reservations are highly recommended for peak hours.
+                    </p>
+</div>
+<!-- Bento-style Reservation Card -->
+<div class="w-full max-w-3xl bg-surface-container-high/60 backdrop-blur-xl border border-outline-variant/50 p-8 md:p-12 shadow-2xl relative overflow-hidden">
+<!-- Decorative Element -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 -mr-16 -mt-16 rounded-full blur-3xl"></div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10" id="reservationForm">
+<!-- Date Input -->
+<div class="relative group">
+<label class="block font-label-md text-primary uppercase mb-2">Select Date</label>
+<div class="flex items-center border-b border-outline-variant group-focus-within:border-primary transition-all py-2">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="calendar_today">calendar_today</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md" placeholder="YYYY-MM-DD" required="" type="date"/>
+</div>
+</div>
+<!-- Time Input -->
+<div class="relative group">
+<label class="block font-label-md text-primary uppercase mb-2">Arrival Time</label>
+<div class="flex items-center border-b border-outline-variant group-focus-within:border-primary transition-all py-2">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="schedule">schedule</span>
+<select class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md appearance-none" required="">
+<option class="bg-surface-container-high" disabled="" selected="" value="">Select Time Slot</option>
+<option class="bg-surface-container-high" value="18:00">18:00 PM</option>
+<option class="bg-surface-container-high" value="19:00">19:00 PM</option>
+<option class="bg-surface-container-high" value="20:00">20:00 PM</option>
+<option class="bg-surface-container-high" value="21:00">21:00 PM</option>
+<option class="bg-surface-container-high" value="22:00">22:00 PM</option>
+</select>
+</div>
+</div>
+<!-- Party Size -->
+<div class="relative group">
+<label class="block font-label-md text-primary uppercase mb-2">Guests</label>
+<div class="flex items-center border-b border-outline-variant group-focus-within:border-primary transition-all py-2">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="groups">groups</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md" max="10" min="1" required="" type="number" value="2"/>
+</div>
+</div>
+<!-- Availability Indicator -->
+<div class="flex items-end pb-2">
+<div class="flex items-center text-on-surface-variant text-sm gap-2" id="availability-status">
+<div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+<span>High availability for selected slot</span>
+</div>
+</div>
+<!-- Full Name -->
+<div class="relative group md:col-span-2">
+<label class="block font-label-md text-primary uppercase mb-2">Full Name</label>
+<div class="flex items-center border-b border-outline-variant group-focus-within:border-primary transition-all py-2">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="person">person</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md" placeholder="e.g. Julian Vane" required="" type="text"/>
+</div>
+</div>
+<!-- Contact Info -->
+<div class="relative group">
+<label class="block font-label-md text-primary uppercase mb-2">Email Address</label>
+<div class="flex items-center border-b border-outline-variant group-focus-within:border-primary transition-all py-2">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="mail">mail</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md" placeholder="vane@lumina.com" required="" type="email"/>
+</div>
+</div>
+<div class="relative group">
+<label class="block font-label-md text-primary uppercase mb-2">Phone Number</label>
+<div class="flex items-center border-b border-outline-variant group-focus-within:border-primary transition-all py-2">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="phone">phone</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md" placeholder="+1 (555) 000-0000" required="" type="tel"/>
+</div>
+</div>
+<!-- CTA Button -->
+<div class="md:col-span-2 mt-4">
+<button class="w-full bg-primary-container text-on-primary-container py-5 font-display-lg text-headline-md uppercase tracking-widest hover:bg-primary transition-all duration-300 transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-4" type="submit">
+                                Check Availability
+                                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<p class="text-center text-on-surface-variant text-xs mt-4 uppercase tracking-widest opacity-60">
+                                Instant confirmation via email &amp; SMS
+                            </p>
+</div>
+</form>
+</div>
+<!-- Secondary Info -->
+<div class="mt-stack-lg grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-3xl">
+<div class="text-center p-6 border border-outline-variant/20 hover:border-primary/40 transition-colors">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="timer">timer</span>
+<h4 class="font-headline-md text-sm uppercase mb-2">Holding Time</h4>
+<p class="text-on-surface-variant text-sm">We hold tables for 15 minutes after reservation time.</p>
+</div>
+<div class="text-center p-6 border border-outline-variant/20 hover:border-primary/40 transition-colors">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="group_add">group_add</span>
+<h4 class="font-headline-md text-sm uppercase mb-2">Large Parties</h4>
+<p class="text-on-surface-variant text-sm">Groups of 8+ please contact us via phone directly.</p>
+</div>
+<div class="text-center p-6 border border-outline-variant/20 hover:border-primary/40 transition-colors">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="verified">verified</span>
+<h4 class="font-headline-md text-sm uppercase mb-2">Cancellation</h4>
+<p class="text-on-surface-variant text-sm">Free cancellation up to 24 hours before your booking.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl bg-surface-container-highest dark:bg-surface-container-highest border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-4">
+<h2 class="font-display-lg text-headline-md font-black text-primary mb-4">LUMINA KITCHEN</h2>
+<p class="text-on-surface-variant font-body-md mb-6">Elevating urban dining through electric energy and culinary precision.</p>
+</div>
+<div class="md:col-span-2">
+<h3 class="font-label-md text-primary uppercase mb-4">Navigation</h3>
+<ul class="space-y-2">
+<li><a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Home</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Menu</a></li>
+<li><a class="font-body-md text-primary hover:underline decoration-primary underline-offset-4 transition-all" href="#">Reservations</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h3 class="font-label-md text-primary uppercase mb-4">Company</h3>
+<ul class="space-y-2">
+<li><a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Careers</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Press</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-on-surface hover:underline decoration-primary underline-offset-4 transition-all" href="#">Contact</a></li>
+</ul>
+</div>
+<div class="md:col-span-4 flex flex-col md:items-end">
+<h3 class="font-label-md text-primary uppercase mb-4">Legal</h3>
+<div class="flex flex-wrap gap-4 md:justify-end mb-6">
+<a class="font-body-md text-on-surface-variant hover:text-on-surface transition-opacity opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-on-surface transition-opacity opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+</div>
+<p class="font-body-md text-on-surface-variant text-xs md:text-right">© 2024 LUMINA KITCHEN. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for the form
+        const reservationForm = document.getElementById('reservationForm');
+        const availabilityStatus = document.getElementById('availability-status');
+
+        reservationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span> CHECKING...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span> RESERVED';
+                btn.classList.replace('bg-primary-container', 'bg-green-600');
+                availabilityStatus.innerHTML = '<div class="w-2 h-2 rounded-full bg-green-500"></div> <span class="text-green-500">Booking Confirmed!</span>';
+                
+                // Show a success message or redirect
+                alert('Success! Your table at Lumina Kitchen has been secured. Check your email for details.');
+            }, 2000);
+        });
+
+        // Simple input interaction effects
+        const inputs = document.querySelectorAll('input, select');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('border-primary');
+            });
+            input.addEventListener('blur', () => {
+                if(!input.value) input.parentElement.classList.remove('border-primary');
+            });
+        });
+    </script>
+</body></html>
